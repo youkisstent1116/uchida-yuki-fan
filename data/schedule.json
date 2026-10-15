@@ -527,6 +527,17 @@
       "link": "https://www.ntv.co.jp/hoshinomieru-machide/",
       "published": true,
       "created_at": "2026-10-09T22:08:23.523653"
+    },
+    {
+      "id": "sch_20261015_88a7e1",
+      "date": "2026-10-17",
+      "end_date": "",
+      "media_type": "電視",
+      "title": "テレビ東京『新 美の巨人たち』神戸女学院",
+      "translated_content": "東京電視台 《新 美的巨人們》 神戶女學院",
+      "link": "https://www.tv-tokyo.co.jp/kyojin/",
+      "published": true,
+      "created_at": "2026-10-15T22:33:58.560581"
     }
   ]
 }
