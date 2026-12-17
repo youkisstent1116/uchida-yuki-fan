@@ -538,6 +538,138 @@
       "link": "https://www.tv-tokyo.co.jp/kyojin/",
       "published": true,
       "created_at": "2026-10-15T22:33:58.560581"
+    },
+    {
+      "id": "sch_20261217_9fcb51",
+      "date": "2026-12-19",
+      "end_date": "",
+      "media_type": "電視",
+      "title": "テレビ朝日『博士ちゃん』２時間ＳＰ",
+      "translated_content": "朝日電視台 小博士 2小時特別篇",
+      "link": "https://www.tv-asahi.co.jp/hakasechan/next/",
+      "published": true,
+      "created_at": "2026-12-17T19:30:21.355087"
+    },
+    {
+      "id": "sch_20261217_79bad6",
+      "date": "2026-12-18",
+      "end_date": "",
+      "media_type": "電視",
+      "title": "Hulu×日本テレビ『星の見える町で』＃11",
+      "translated_content": "Hulu×日本電視台《在看得見星星的小鎮》＃11",
+      "link": "https://www.youtube.com/watch?v=AwYc01UiUYM",
+      "published": true,
+      "created_at": "2026-12-17T19:31:46.966104"
+    },
+    {
+      "id": "sch_20261217_5a049f",
+      "date": "2026-12-11",
+      "end_date": "",
+      "media_type": "電視",
+      "title": "Hulu×日本テレビ『星の見える町で』＃10",
+      "translated_content": "Hulu×日本電視台《在看得見星星的小鎮》＃10",
+      "link": "https://www.youtube.com/watch?v=AwYc01UiUYM",
+      "published": true,
+      "created_at": "2026-12-17T19:37:00.399859"
+    },
+    {
+      "id": "sch_20261217_e0ce51",
+      "date": "2026-12-04",
+      "end_date": "",
+      "media_type": "電視",
+      "title": "Hulu×日本テレビ『星の見える町で』＃9",
+      "translated_content": "Hulu×日本電視台《在看得見星星的小鎮》＃9",
+      "link": "https://www.youtube.com/watch?si=Qjqua_m7A8LsYls9&v=AwYc01UiUYM&feature=youtu.be",
+      "published": true,
+      "created_at": "2026-12-17T19:37:43.588402"
+    },
+    {
+      "id": "sch_20261217_28a425",
+      "date": "2026-12-04",
+      "end_date": "",
+      "media_type": "電視",
+      "title": "Hulu×日本テレビ『星の見える町で』＃８",
+      "translated_content": "Hulu×日本電視台《在看得見星星的小鎮》＃8",
+      "link": "https://tver.jp/episodes/epof0c7k1i",
+      "published": true,
+      "created_at": "2026-12-17T19:38:21.471108"
+    },
+    {
+      "id": "sch_20261217_664744",
+      "date": "2026-11-27",
+      "end_date": "",
+      "media_type": "電視",
+      "title": "Hulu×日本テレビ『星の見える町で』＃７",
+      "translated_content": "Hulu×日本電視台《在看得見星星的小鎮》＃7",
+      "link": "https://tver.jp/episodes/ep3qexkjzz",
+      "published": true,
+      "created_at": "2026-12-17T19:38:49.562772"
+    },
+    {
+      "id": "sch_20261217_7c416f",
+      "date": "2026-11-24",
+      "end_date": "",
+      "media_type": "雜誌",
+      "title": "GetNavi １月号",
+      "translated_content": "GetNavi雜誌 1月號 發行",
+      "link": "https://one-publishing.co.jp/magazines/4912136710172/",
+      "published": true,
+      "created_at": "2026-12-17T19:39:20.033182"
+    },
+    {
+      "id": "sch_20261217_487a53",
+      "date": "2026-11-20",
+      "end_date": "",
+      "media_type": "電視",
+      "title": "Hulu×日本テレビ『星の見える町で』＃６",
+      "translated_content": "Hulu×日本電視台《在看得見星星的小鎮》＃6",
+      "link": "https://tver.jp/episodes/epflhe3jyx",
+      "published": true,
+      "created_at": "2026-12-17T19:39:55.031973"
+    },
+    {
+      "id": "sch_20261217_484cd9",
+      "date": "2026-11-13",
+      "end_date": "",
+      "media_type": "電視",
+      "title": "Hulu×日本テレビ『星の見える町で』＃５",
+      "translated_content": "Hulu×日本電視台《在看得見星星的小鎮》＃5",
+      "link": "https://tver.jp/episodes/epv7iwqr8f",
+      "published": true,
+      "created_at": "2026-12-17T19:41:12.544511"
+    },
+    {
+      "id": "sch_20261217_97cfce",
+      "date": "2026-11-06",
+      "end_date": "",
+      "media_type": "電視",
+      "title": "Hulu×日本テレビ『星の見える町で』＃４",
+      "translated_content": "Hulu×日本電視台《在看得見星星的小鎮》＃4",
+      "link": "https://tver.jp/episodes/epmc3st8af",
+      "published": true,
+      "created_at": "2026-12-17T19:41:47.213518"
+    },
+    {
+      "id": "sch_20261217_b07bda",
+      "date": "2026-10-30",
+      "end_date": "",
+      "media_type": "電視",
+      "title": "Hulu×日本テレビ『星の見える町で』＃３",
+      "translated_content": "Hulu×日本電視台《在看得見星星的小鎮》＃3",
+      "link": "https://tver.jp/episodes/eplktch20a",
+      "published": true,
+      "created_at": "2026-12-17T19:42:18.800162"
+    },
+    {
+      "id": "sch_20261217_b9dabb",
+      "date": "2026-10-23",
+      "end_date": "",
+      "media_type": "電視",
+      "title": "Hulu×日本テレビ『星の見える町で』＃２",
+      "translated_content": "Hulu×日本電視台《在看得見星星的小鎮》＃2",
+      "link": "https://tver.jp/episodes/epwm6g3cjz",
+      "published": true,
+      "created_at": "2026-12-17T19:42:47.327335"
     }
   ]
 }
