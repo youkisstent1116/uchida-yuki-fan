@@ -74,7 +74,7 @@ async function initHomePage() {
     const [vd, sd] = await Promise.all([loadData('voice'), loadData('schedule')]);
     const voices = publishedPosts(vd).sort((a, b) => b.original_date.localeCompare(a.original_date));
     const schedules = publishedPosts(sd).sort((a, b) => b.date.localeCompare(a.date));
-    renderHomeVoice(voices.slice(0, 3));
+    renderHomeVoice(voices.slice(0, 4));
     renderHomeSchedule(schedules.slice(0, 5));
   } catch (e) {
     console.error(e);
